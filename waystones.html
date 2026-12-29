@@ -467,11 +467,6 @@ td .q{margin-right:.3rem;color:var(--ink3);font-size:.88rem;font-weight:400}
 .mk .n8{margin-left:auto}
 .mk :is(button,a){position:relative;display:flex;align-items:center;gap:.5rem;min-height:2.4rem;padding:.1rem .9rem;border:0;border-radius:.55rem;background:var(--raise);color:var(--ink);font:500 .92rem/1.2 var(--f);text-decoration:none;white-space:nowrap;cursor:pointer;box-shadow:inset 0 1px 0 var(--edge)}
 .mk :is(button,a):hover{box-shadow:inset 0 0 0 2px var(--ac-line)}
-.seg{display:flex;align-items:center;gap:.15rem;padding:.2rem;border-radius:.6rem;background:var(--field);box-shadow:inset 0 0 0 1px var(--line)}
-.seg span{padding:0 .3rem 0 .55rem;color:var(--ink2);font-size:.92rem;white-space:nowrap}
-.mk .seg button{min-height:2rem;padding:.05rem .75rem;border-radius:.42rem;background:none;color:var(--ink2);font-weight:700;box-shadow:none}
-.mk .seg button:hover{color:var(--ink);box-shadow:inset 0 0 0 1px var(--ac-line)}
-.mk .seg button[aria-pressed=true]{background:var(--ac-soft);color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac-line)}
 .got{display:flex;align-items:center;gap:.3rem;flex:1 0 calc(100% - 11.2rem);min-width:0}
 .mk .cu{flex:1;min-width:0;padding:.1rem .7rem .1rem .85rem;background:var(--field);font-size:.85rem;white-space:normal;word-break:keep-all;text-align:left;box-shadow:inset 0 0 0 1px var(--line)}
 .cu span{flex:1;text-wrap:balance}
@@ -493,11 +488,6 @@ td .q{margin-right:.3rem;color:var(--ink3);font-size:.88rem;font-weight:400}
 .mk a .u{width:1.2rem;height:1.2rem}
 .mk a.hot{background:var(--ac);color:var(--bg)}
 .mk [data-tip]::after{top:calc(100% + .4rem);bottom:auto}
-.srv{display:flex;align-items:center;margin-left:auto}
-.srv span{display:flex;gap:.45rem;padding:.3rem .8rem;border-radius:1rem;background:var(--field);color:var(--ink2);font-size:.92rem;line-height:1.3;white-space:nowrap;box-shadow:inset 0 0 0 1px var(--line)}
-.srv i{font-style:normal}
-.srv b{color:var(--ac)}
-.srv+#theme{margin-left:.4rem}
 .tier h4{margin:1.15rem 0 .55rem}
 .tier h4:first-of-type{margin-top:0}
 .tier h4 small{margin-left:.7rem;color:var(--ink2);font-size:.92rem;font-weight:400}
@@ -506,9 +496,21 @@ td .q{margin-right:.3rem;color:var(--ink3);font-size:.88rem;font-weight:400}
 .nt{margin:1rem 0 0;color:var(--ink3);font-size:.9rem}
 @container (max-width:44rem){.two{grid-template-columns:minmax(0,1fr)}.one .sq small{margin-right:.1rem;letter-spacing:-.02em}#detail>.mk{column-gap:.45rem}.mk :is(button,a){padding-inline:.65rem}.mk .seg button{padding-inline:.55rem}}
 @container (max-width:38rem){.hrd,.one{grid-template-columns:minmax(0,1fr)}.one>div{grid-template-columns:repeat(auto-fill,minmax(4.1rem,1fr));margin-bottom:.4rem}}
-@media (max-width:820px){#detail>.mk{top:2.35rem;margin:-1.1rem -1rem .5rem;padding:1.1rem 1rem .2rem}.srv{position:sticky;right:calc(-1*var(--gut));padding:0 .6rem 0 1.4rem;background:linear-gradient(90deg,transparent,var(--bg) 1.1rem)}.srv i{display:none}}
+@media (max-width:820px){#detail>.mk{top:2.35rem;margin:-1.1rem -1rem .5rem;padding:1.1rem 1rem .2rem}}
 @container (max-width:40rem){#detail>.mk{top:-.52rem}.mk h3.t{margin-right:auto}.got{order:1;flex-basis:100%}.mk :is(.n8,a,[data-k=site]){order:2}.mk .n8{margin:0 auto 0 0}}
 @container (max-width:32rem){#detail>.mk{top:-3.15rem}.mk h3.t{flex-basis:100%}}
+.seg{display:flex;align-items:center;gap:.15rem;padding:.2rem;border-radius:.6rem;background:var(--field);box-shadow:inset 0 0 0 1px var(--line)}
+.seg span{padding:0 .3rem 0 .55rem;color:var(--ink2);font-size:.92rem;white-space:nowrap}
+.seg button{display:flex;align-items:center;min-height:2rem;padding:.05rem .75rem;border:0;border-radius:.42rem;background:none;color:var(--ink2);font:700 .92rem/1.2 var(--f);white-space:nowrap;cursor:pointer;box-shadow:none}
+.seg button:hover{color:var(--ink);box-shadow:inset 0 0 0 1px var(--ac-line)}
+.seg button[aria-pressed=true]{background:var(--ac-soft);color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac-line)}
+.srv{display:flex;align-items:center;margin-left:auto}
+.srv button{display:flex;gap:.45rem;padding:.3rem .8rem;border:0;border-radius:1rem;background:var(--field);color:var(--ink2);font:400 .92rem/1.3 var(--f);white-space:nowrap;cursor:pointer;box-shadow:inset 0 0 0 1px var(--line)}
+.srv button:hover{box-shadow:inset 0 0 0 1px var(--ac)}
+.srv i{font-style:normal}
+.srv b{color:var(--ac)}
+.srv+#theme{margin-left:.4rem}
+@media (max-width:820px){nav.tabs{overflow-x:auto;scrollbar-width:none}.srv{position:sticky;right:calc(-1*var(--gut));padding:0 .6rem 0 1.4rem;background:linear-gradient(90deg,transparent,var(--bg) 1.1rem)}.srv i{display:none}}
 </style>
 </head>
 <body>
@@ -559,7 +561,7 @@ var late;addEventListener('resize',function(){clearTimeout(late);late=setTimeout
 function go(){price();join();fit()}
 if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',go);else go();
 })()</script></nav>
-<nav class="tabs" aria-label="本頁內容"><a href="#flow"><svg class="g" aria-hidden="true"><use href="#g-steps"/></svg>分類流程</a><a href="#detail"><svg class="g" aria-hidden="true"><use href="#g-tag"/></svg>屬性搜尋與價格</a><a href="#hard"><svg class="g" aria-hidden="true"><use href="#g-stop"/></svg>高難度詞綴</a><a href="#tiers"><svg class="g" aria-hidden="true"><use href="#g-level"/></svg>階級 14、16 分類</a><div class="srv"><span title="市場連結的伺服器"><i>市場</i><b>台服</b></span></div><button id="theme" type="button" title="日間／夜間配色" aria-label="切換日間與夜間配色"><svg class="u" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.300M12 19.200v2.300M2.500 12h2.300M19.200 12h2.300M5.300 5.300l1.600 1.600M17.100 17.100l1.600 1.600M18.700 5.300l-1.600 1.600M6.900 17.100l-1.600 1.600"/></svg><svg class="u" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg></button></nav>
+<nav class="tabs" aria-label="本頁內容"><a href="#flow"><svg class="g" aria-hidden="true"><use href="#g-steps"/></svg>分類流程</a><a href="#detail"><svg class="g" aria-hidden="true"><use href="#g-tag"/></svg>屬性搜尋與價格</a><a href="#hard"><svg class="g" aria-hidden="true"><use href="#g-stop"/></svg>高難度詞綴</a><a href="#tiers"><svg class="g" aria-hidden="true"><use href="#g-level"/></svg>階級 14、16 分類</a><div class="srv"><button type="button" title="市場連結的伺服器，點選切換"><i>市場</i><b>台服</b></button></div><button id="theme" type="button" title="日間／夜間配色" aria-label="切換日間與夜間配色"><svg class="u" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.200"/><path d="M12 2.500v2.300M12 19.200v2.300M2.500 12h2.300M19.200 12h2.300M5.300 5.300l1.600 1.600M17.100 17.100l1.600 1.600M18.700 5.300l-1.600 1.600M6.900 17.100l-1.600 1.600"/></svg><svg class="u" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.200A8.300 8.300 0 0 1 9.800 4a8.300 8.300 0 1 0 10.200 10.200z"/></svg></button></nav>
 <main>
 <header class="ttl"><svg class="stn" data-t="stone" viewBox="0 0 160 192" aria-hidden="true"><use href="#st-way"/><text x="80" y="118">15</text></svg><div><h1>換界石整理</h1>
 <p class="sub">適用於製作完成並汙染的換界石。價格為台服最低開價：階級 15 為 2026-12-26（800 筆掛單，1d = 25c），階級 16 為 2026-12-29（460 筆掛單，1d = 30c）。d = 神聖石，c = 混沌石，e = 崇高石。</p></div></header>
@@ -577,6 +579,17 @@ D.addEventListener('click',function(e){var b=e.target.closest('[data-rx]');if(!b
 if(navigator.clipboard)navigator.clipboard.writeText(s).then(ok,no);else no()})
 })();
 (function(){
+var D=document,R=D.documentElement,K='handbook-server',N={"tw":"台服","intl":"國際服"},all=function(s){return [].slice.call(D.querySelectorAll(s))};
+function kept(){try{return localStorage.getItem(K)==='intl'?'intl':'tw'}catch(x){return R.dataset.server||'tw'}}
+function set(v){R.dataset.server=v;
+all('.srv b').forEach(function(b){b.textContent=N[v]});
+all('.seg[data-k=site] button').forEach(function(b){b.setAttribute('aria-pressed',b.value===v)});
+all('a[data-intl]').forEach(function(a){if(!a.dataset.tw)a.dataset.tw=a.getAttribute('href');a.href=a.dataset[v]});
+D.dispatchEvent(new Event('server'))}
+D.addEventListener('click',function(e){var b=e.target.closest('.seg[data-k=site] button,.srv button');if(!b)return;var v=b.value||(R.dataset.server==='tw'?'intl':'tw');try{localStorage.setItem(K,v)}catch(x){}set(v)});
+addEventListener('storage',function(e){if(!e.key||e.key===K)set(kept())});addEventListener('pageshow',function(e){if(e.persisted)set(kept())});
+set(kept())})();
+(function(){
 /*M*/
 var K={"怪物稀有度":"map_rare_monsters","物品稀有度":"map_iir","怪物效能":"map_magic_monsters","怪群大小":"map_packsize","換界石掉落機率":"map_bonus"},Q={"status":{"option":"securable"},"filters":{"type_filters":{"filters":{"category":{"option":"map.waystone"}}},"misc_filters":{"filters":{"corrupted":{"option":"true"}}},"map_filters":{"filters":{"map_tier":{"min":15,"max":15}}}},"stats":[{"type":"and","filters":[{"id":"pseudo.pseudo_number_of_affix_mods","value":{"min":8}}]}]},W={"tw":"https://pathofexile.tw/trade2/search/poe2/%E7%93%A6%E7%88%BE%E5%85%8B%E6%8B%89%E6%96%AF%E5%BE%81%E6%9C%8D%E8%80%85/","intl":"https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/"};
 function say(c){return Object.keys(K).filter(function(k){return c[k]}).map(function(k){return k+' '+c[k]+'%'}).join('＋')}
@@ -585,11 +598,11 @@ function gz(s){var n=s.length,b=[31,139,8,0,0,0,0,0,0,3,1,n,n>>8,~n,~n>>8],c=-1,
 c=~c;b.push(c,c>>8,c>>16,c>>24,n,n>>8,0,0);return btoa(String.fromCharCode.apply(null,b.map(function(x){return x&255}))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
 function url(c,site,tier,n8){var q=JSON.parse(JSON.stringify(Q)),f=q.filters.map_filters.filters;f.map_tier={min:tier,max:tier};Object.keys(K).forEach(function(k){if(c[k])f[K[k]]={min:c[k]}});if(!n8)delete q.stats;return W[site]+gz(JSON.stringify(q))}
 /*M end*/
-var P=document.getElementById('detail'),all=function(s){return [].slice.call(P.querySelectorAll(s))},A=P.querySelector('.mk a'),N=P.querySelector('.n8'),C=P.querySelector('.ch'),F=P.querySelector('.cu'),B=all('.sq[data-rx]'),T={},sel={},tier=15,multi=false,site='tw';
+var P=document.getElementById('detail'),all=function(s){return [].slice.call(P.querySelectorAll(s))},A=P.querySelector('.mk a'),N=P.querySelector('.n8'),C=P.querySelector('.ch'),F=P.querySelector('.cu'),B=all('.sq[data-rx]'),T={},sel={},tier=15,multi=false;
 B.forEach(function(b){b.c={};b.getAttribute('aria-label').replace(/ 以上$/,'').split('＋').forEach(function(x,i,a){if(a.length<2)T[x]=b;x=x.split(' ');b.c[x[0]]=parseInt(x[1])})});
 function inside(b){return Object.keys(b.c).every(function(k){return sel[k]===b.c[k]})}
 function whole(b){return inside(b)&&Object.keys(b.c).length===Object.keys(sel).length&&!(tier===16&&b.matches('.no6,.row'))}
-function show(){var t=say(sel),r=t?mix(sel,function(l){return T[l].dataset.rx}):'',e=!N.disabled&&N.getAttribute('aria-pressed')==='true';
+function show(){var site=document.documentElement.dataset.server,t=say(sel),r=t?mix(sel,function(l){return T[l].dataset.rx}):'',e=!N.disabled&&N.getAttribute('aria-pressed')==='true';
 B.forEach(function(b){b.classList.toggle('on',multi?inside(b):whole(b))});
 if(r!==F.dataset.rx){F.dataset.rx=r;F.classList.remove('done')}
 F.disabled=C.hidden=!t;F.firstChild.textContent=t.replace(/ /g,'\u00a0').replace(/＋/g,'\u2060＋\u200b')||F.dataset[multi?'many':'one'];F.setAttribute('aria-label',t?'複製正則：'+t:F.firstChild.textContent);C.setAttribute('aria-label','清除 '+t);
@@ -598,13 +611,12 @@ function seg(k,f){var R=all('.seg[data-k='+k+'] button');R.forEach(function(r){r
 seg('tier',function(v){tier=+v;P.dataset.tier=v;N.disabled=tier===16;if(tier===16&&multi)Object.keys(sel).forEach(function(k){if(T[k+' '+sel[k]+'%'].matches('.no6'))delete sel[k]});
 all('.sq,.n8,.mk a').forEach(function(b){['s','rx','tip'].forEach(function(k){var x=b.dataset[k],y=b.dataset[k+'6'];if(y===undefined)delete b.dataset[k];else b.dataset[k]=y;if(x===undefined)delete b.dataset[k+'6'];else b.dataset[k+'6']=x});b.classList.remove('done')})});
 seg('mode',function(v){multi=v==='n';P.classList.toggle('multi',multi)});
-seg('site',function(v,r){site=v;document.querySelector('.srv b').textContent=r.textContent;try{localStorage.setItem('waystone-site',v)}catch(x){}});
 P.addEventListener('click',function(e){var b=e.target.closest('.sq[data-rx]');if(!b)return;
 if(!multi){sel=Object.assign({},b.c);show();return}
 e.stopPropagation();if(inside(b))Object.keys(b.c).forEach(function(k){delete sel[k]});else Object.assign(sel,b.c);show();void F.offsetWidth;F.click()});
 N.addEventListener('click',function(){N.setAttribute('aria-pressed',N.getAttribute('aria-pressed')!=='true');show()});
 C.addEventListener('click',function(){sel={};show()});
-try{if(localStorage.getItem('waystone-site')==='intl')P.querySelector('.seg [value=intl]').click()}catch(x){}
+document.addEventListener('server',show);show()
 })()
 </script>
 </body>
